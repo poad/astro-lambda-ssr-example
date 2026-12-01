@@ -1,9 +1,20 @@
 {
   "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 100,
+  "tabWidth": 2,
+  "useTabs": false,
   "semi": true,
-  "singleQuote": true,
+  "singleQuote": false,
   "trailingComma": "all",
-  "printWidth": 80,
-  "sortPackageJson": false,
-  "ignorePatterns": ["dist", ".astro"]
+  "bracketSpacing": true,
+  "bracketSameLine": false,
+  "singleAttributePerLine": false,
+  "endOfLine": "lf",
+  "insertFinalNewline": true,
+  "embeddedLanguageFormatting": "auto",
+  "astro": {
+    "compressHTML": "jsx",
+    "skipFrontmatter": false
+  },
+  "ignorePatterns": ["dist/**", ".astro/**", "node_modules/**"]
 }

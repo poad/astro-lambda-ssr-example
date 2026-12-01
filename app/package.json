@@ -1,7 +1,7 @@
 {
   "name": "astro-lambda-ssr-example",
-  "type": "module",
   "version": "0.0.1",
+  "type": "module",
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
@@ -20,6 +20,7 @@
     "astro": "^7.4.13"
   },
   "devDependencies": {
+    "@astrojs/compiler-rs": "^0.5.3",
     "@typescript/native": "npm:typescript@^7.0.2",
     "eslint-plugin-astro": "^3.2.1",
     "oxfmt": "^0.80.0",

@@ -109,12 +109,7 @@
       }
     },
     {
-      "files": [
-        "**/*.astro/*.js",
-        "*.astro/*.js",
-        "**/*.astro/*.ts",
-        "*.astro/*.ts"
-      ],
+      "files": ["**/*.astro/*.js", "*.astro/*.js", "**/*.astro/*.ts", "*.astro/*.ts"],
       "globals": {
         "AudioPlaybackStats": "readonly",
         "AudioSession": "readonly",
