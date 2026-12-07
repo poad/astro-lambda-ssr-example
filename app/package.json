@@ -22,7 +22,7 @@
   "devDependencies": {
     "@astrojs/compiler-rs": "^0.5.3",
     "@typescript/native": "npm:typescript@^7.0.2",
-    "eslint-plugin-astro": "^3.2.2",
+    "eslint-plugin-astro": "^3.2.3",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
     "prettier": "^3.10.1",
