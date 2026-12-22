@@ -23,8 +23,8 @@
     "@astrojs/compiler-rs": "^0.6.0",
     "@typescript/native": "npm:typescript@^7.0.2",
     "eslint-plugin-astro": "^3.2.3",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
